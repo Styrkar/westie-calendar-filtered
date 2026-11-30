@@ -627,4 +627,30 @@ URL:https://westiecommunity.de/event/cologne-westie-weekend/
 LOCATION:Niedersachsen
 END:VEVENT
 
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270114T194500
+DTEND;TZID=Europe/Berlin:20270114T204500
+DTSTAMP:20261026T122127Z
+CREATED:20261006T180136Z
+LAST-MODIFIED:20261026T122127Z
+UID:10005803-1799955900-1799959500@westiecommunity.de
+SUMMARY:WCS Level 2 | Paderborn
+DESCRIPTION:🔥 West Coast Swing Level 2 – du willst mehr? \nDich hat das WCS-Fieber gepackt? Die Basics wie Sugar Push\, Left Side Pass\, Underarm Turn und Whip sitzen schon und du hast Lust auf den nächsten Step? Dann bist du in Level 2 genau richtig! 🙌 \nHier erweiterst du dein Repertoire und lernst spannende Semi-Basics und neue Konzepte wie Rock’n’Go oder Extension kennen. \nAlle 2 Wochen einsteigen\, gemeinsam tanzen\, Neues ausprobieren und dabei immer sicherer auf der Tanzfläche werden. 🕺💃 \n👉 Du bist dir noch nicht sicher? Komm einfach zu einer Schnupperstunde vorbei!
+URL:https://westiecommunity.de/event/wcs-level-2-paderborn/2027-01-14/
+LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270114T201500
+DTEND;TZID=Europe/Berlin:20270114T220000
+DTSTAMP:20261126T075708Z
+CREATED:20260917T082430Z
+LAST-MODIFIED:20261126T075708Z
+UID:10003622-1799957700-1799964000@westiecommunity.de
+SUMMARY:Weekly Social bei Westiefeld
+DESCRIPTION:Einmal die Woche lädt Westiefeld nach ihren Kursen ein zum Social ins Haus Wellensiek im Bielefelder Westen. \nDie Idee: Üben\, Austauschen und Tanzen – ganz unkompliziert. \nGäste sind dabei immer herzlich willkommen!
+URL:https://westiecommunity.de/event/weekly-social-bei-westiefeld-6/2027-01-14/
+LOCATION:Haus Wellensiek\, Wellensiek 108A\, Bielefeld\, NRW\, 33619\, Germany
+END:VEVENT
+END:VCALENDAR
 END:VCALENDAR
