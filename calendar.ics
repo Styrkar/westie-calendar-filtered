@@ -4,32 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261204T190000
-DTEND;TZID=Europe/Berlin:20261204T233000
-DTSTAMP:20260220T165741Z
-CREATED:20250112T131158Z
-LAST-MODIFIED:20260220T165741Z
-UID:10000620-1796410800-1796427000@westiecommunity.de
-SUMMARY:WCS Practice Night
-DESCRIPTION:Am 1. Freitag im Monat findet unsere Practice Night mit Fortgeschrittenen-Workshop statt. \nWorkshop ab 19:00 Uhr (Voraussetzung: Five Basics). \nUm 20:00 Uhr startet dann die Party.
-URL:https://westiecommunity.de/event/wcs-und-zouk-practice-night-2-areas/2026-12-04/
-LOCATION:Dance Fusion Aachen\, Adalbertsteinweg 208\, Aachen\, NRW\, 52066\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261204T200000
-DTEND;TZID=Europe/Berlin:20261204T235900
-DTSTAMP:20260916T135307Z
-CREATED:20260916T135307Z
-LAST-MODIFIED:20260916T135307Z
-UID:10003574-1796414400-1796428740@westiecommunity.de
-SUMMARY:WCS Party
-DESCRIPTION:Die West Coast Swing-Tanzparty in den Räumlichkeiten der Tanzschule Pape-Eicker/Schmidt in Hamm. \nEs sind genügend Parkplätze vor Ort und in den umliegenden Straßen verfügbar. \nEintritt: 7\,-€ pro Person
-URL:https://westiecommunity.de/event/wcs-party-11/
-LOCATION:Tanzschule Pape-Eicker/Schmidt\, Bismarckstraße 22\, Hamm\, NRW\, 59065\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261205T120000
 DTEND;TZID=Europe/Berlin:20261205T160000
 DTSTAMP:20260127T205356Z
@@ -118,6 +92,19 @@ SUMMARY:West Coast Swing Social Dance
 DESCRIPTION:25.  Februar @ 21:00 - 23:00 Uhr\nDie wöchentliche WCS Party bei Dresen! \nBeginn 21 Uhr\nEnde 23 Uhr \nEintritt frei!
 URL:https://westiecommunity.de/event/west-coast-swing-social-dance-18/2026-12-10/
 LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20261211T203000
+DTEND;TZID=Europe/Berlin:20261211T233000
+DTSTAMP:20261204T073713Z
+CREATED:20261204T073713Z
+LAST-MODIFIED:20261204T073713Z
+UID:10006879-1797021000-1797031800@westiecommunity.de
+SUMMARY:Double Decker Dance - Practice Evening
+DESCRIPTION:💃🕺DOUBLE DECKER DANCE💃🕺\nPractice Evening \nDieses Mal:\nWEST COAST SWING — LINDYHOP \nUnser Motto:\nEINFACH mal ins Wochenende tanzen. \n✨Special:\n20:30 Uhr Schnupper Workshops\nSaal 1 Lindyhop mit Caro & Uwe\nSaal 2 West Coast Swing mit Katrin \n✨Diese Practice bietet eine Plattform\, das Erlernte und seine Szene Tänze zu festigen. \n✨2 Floors mit 2 unterschiedlichen Tanzstilen (siehe Flyer)\n- tanzen auf ZWEI Tanzflächen ✨ \nVon 21:00 - 0:00 Uhr läd nicht nur die Tanzfläche zum tanzen sondern auch unser gemütlicher Barbereich zum Erfrischen und Verweilen ein. \nWir freuen uns auf euch 🤗 \nWo?\nTanzschule Husemeyer\nSalzmannstraße 56a\n48147 Münster \nPractice Start auf 2 Floors 21 Uhr\nEnde 0 Uhr\nEintritt 7\,50 €\n(1 Getränk im Wert von 3\,50 € inklusive) \n🥤Bitte keine eigenen Getränke mitbringen. \n(Alle Informationen unter Vorbehalt - Änderungen möglich).
+URL:https://westiecommunity.de/event/double-decker-dance-practice-evening-7/
+LOCATION:ADTV - Tanzschule Husemeyer\, Salzmannstraße 56a\, Münster\, NRW\, 48147\, Germany
 END:VEVENT
 
 BEGIN:VEVENT
@@ -559,7 +546,7 @@ UID:10002160-1799949600-1800244800@westiecommunity.de
 SUMMARY:Cologne Calling - WSDC Trial Event
 DESCRIPTION:Home
 URL:https://westiecommunity.de/event/cologne-westie-weekend/
-LOCATION:Niedersachsen
+LOCATION:NRW
 END:VEVENT
 
 BEGIN:VEVENT
@@ -617,11 +604,11 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20270118T180000
 DTEND;TZID=Europe/Berlin:20270118T190000
-DTSTAMP:20261124T090719Z
+DTSTAMP:20261204T123418Z
 CREATED:20261124T090719Z
-LAST-MODIFIED:20261124T090719Z
+LAST-MODIFIED:20261204T123418Z
 UID:10006876-1800295200-1800298800@westiecommunity.de
-SUMMARY:WCS Beginner Kurs\, BS
+SUMMARY:WCS Beginner Kurs\, Braunschweig
 DESCRIPTION:West Coast Swing ist ein moderner Paartanz aus den USA und gehört zur Familie der Swing-Tänze. In seiner heutigen Form unterscheidet er sich jedoch deutlich von klassischen Swing-Stilen wie dem Lindy Hop. Sein besonderer Reiz liegt in seiner Vielseitigkeit – getanzt wird zu den unterschiedlichsten Musikrichtungen. \nIm Mittelpunkt steht das harmonische Zusammenspiel zwischen Führen und Folgen. Diese feine Abstimmung innerhalb des Tanzpaares ermöglicht es\, Bewegungsabläufe im Moment entstehen zu lassen und individuelle Akzente zu setzen. \nHier erlernt ihr die ersten Grundlagen des Tanzes. Basics\, Footwork\, Musicality. \nGeeignet für:\nTanzbegeisterte ohne Vorerfahrung im West Coast Swing\nLGBTIQIA+ Community und Allies\nTanzbegeisterte ohne festen Tanzpartner*in \n8 Termine montags 18-19 Uhr ab 18.01.2026 \nMelde dich gerne alleine an\, oder zu zweit.\nDa wir auch Partner*innen wechseln\, ist eine Anmeldung mit Partner*in nicht nötig.\n1 Ticket pro Person\nOrt: Saal 3 - BTSC\, Böcklerstr. 219a Eingang A \nEvent findet nur statt\, wenn Mindestteilnehmeranzahl erreicht wird.\nDanach soll daraus ein dauerhaftes Angebot entstehen\, das jeden Montag zur genau dieser Uhrzeit stattfindet und mit einer Vereinsmitgliedschaft verbunden ist. \nHinweis: Bitte bequeme Kleidung tragen und flache Schuhe\, mit eher glatter\, sauberer Sohle. Straßenschuhe hinterlassen auf dem Parkett Schäden\, können somit nicht zum Einsatz kommen.
 URL:https://westiecommunity.de/event/wcs-beginner-kurs-bs/
 LOCATION:Braunschweiger Tanz-Sport-Club e.V.\, Böcklerstr. 219 A\, Braunschweig\, Niedersachsen\, 38102\, Germany
@@ -640,4 +627,17 @@ URL:https://westiecommunity.de/event/mini-social/2027-01-20/
 LOCATION:kx Kochtokrax Unna\, Südring 31\, Unna\, NRW\, 59423\, Germany
 END:VEVENT
 
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270121T194500
+DTEND;TZID=Europe/Berlin:20270121T204500
+DTSTAMP:20261026T122127Z
+CREATED:20261006T180136Z
+LAST-MODIFIED:20261026T122127Z
+UID:10005804-1800560700-1800564300@westiecommunity.de
+SUMMARY:WCS Level 2 | Paderborn
+DESCRIPTION:🔥 West Coast Swing Level 2 – du willst mehr? \nDich hat das WCS-Fieber gepackt? Die Basics wie Sugar Push\, Left Side Pass\, Underarm Turn und Whip sitzen schon und du hast Lust auf den nächsten Step? Dann bist du in Level 2 genau richtig! 🙌 \nHier erweiterst du dein Repertoire und lernst spannende Semi-Basics und neue Konzepte wie Rock’n’Go oder Extension kennen. \nAlle 2 Wochen einsteigen\, gemeinsam tanzen\, Neues ausprobieren und dabei immer sicherer auf der Tanzfläche werden. 🕺💃 \n👉 Du bist dir noch nicht sicher? Komm einfach zu einer Schnupperstunde vorbei!
+URL:https://westiecommunity.de/event/wcs-level-2-paderborn/2027-01-21/
+LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
+END:VEVENT
+END:VCALENDAR
 END:VCALENDAR
