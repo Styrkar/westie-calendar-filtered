@@ -4,32 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261205T120000
-DTEND;TZID=Europe/Berlin:20261205T160000
-DTSTAMP:20260127T205356Z
-CREATED:20260127T205356Z
-LAST-MODIFIED:20260127T205356Z
-UID:10002165-1796472000-1796486400@westiecommunity.de
-SUMMARY:Cologne Westie Brunch
-DESCRIPTION:🥐 Cologne Westie Brunch im Tor28 🥐\nEinmal im Monat wird’s bei uns gemütlich. Mit Musik\, Kaffee\, selbstgemachtem Buffet und Platz zum Quatschen und Tanzen.\nOffen für alle\, egal ob du Tanzneuling bist oder schon ewig dabei.\nBring einfach was fürs Buffet mit\, teste dich durch 10 Kuchen oder 5 Hummus-Variationen und genieß den Tag. \n🎁 Immer mal wieder gibt’s kleine Specials: Slushies\, Frappee\, Waffeln oder was auch immer uns (oder euch) gerade so einfällt.\nUnd falls du jemanden kennst\, der/die unbedingt mal West Coast Swing lernen sollte: Vor dem Brunch\, von 10:00-12:00 findet immer ein First Steps-Schnupperkurs statt.\nhttps://cologneswingconnection.de/einstieg/kurse-und-preise/ \n⏰ Uhrzeit: 12:00 – 16:00 Uhr\n🏡 Ort: Tor28\, Machabäerstraße 28\, 50668 Köln\n💰 5 € Unkostenbeitrag (keine Voranmeldung nötig)\n👣 Social Dancing inklusive\n🧡 Offen für alle – auch für Nichttänzer*innen
-URL:https://westiecommunity.de/event/cologne-westie-brunch-9/
-LOCATION:Tor 28\, Machabäerstr. 28\, Köln\, NRW\, 50668\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261205T193000
-DTEND;TZID=Europe/Berlin:20261205T210000
-DTSTAMP:20261117T194028Z
-CREATED:20261117T193856Z
-LAST-MODIFIED:20261117T194028Z
-UID:10006875-1796499000-1796504400@westiecommunity.de
-SUMMARY:Workshop in Moers "Connect & Communicate" mit Cliff & Birte
-DESCRIPTION:Wir spielen mit den Basic Figuren\, schauen\, wo wir kommunizieren könnenund welche Variationen sich daraus ergeben. Wichtig ist uns\, dass sowohl Leader \,als auch Follower den Tanz aktiv beeinflussen können. \nNach dem Workshop findet eine Party statt (für WS-Teilnehmer kostenlos\, sonst 7\,-)
-URL:https://westiecommunity.de/event/workshop-in-moers-connect-communicate-mit-cliff-birte/
-LOCATION:CITY-Tanzschule Gottlieb Moers\, Neuer Wall 2\, Moers\, NRW\, 47441\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261209T210000
 DTEND;TZID=Europe/Berlin:20261209T220000
 DTSTAMP:20261013T082151Z
@@ -638,6 +612,45 @@ SUMMARY:WCS Level 2 | Paderborn
 DESCRIPTION:🔥 West Coast Swing Level 2 – du willst mehr? \nDich hat das WCS-Fieber gepackt? Die Basics wie Sugar Push\, Left Side Pass\, Underarm Turn und Whip sitzen schon und du hast Lust auf den nächsten Step? Dann bist du in Level 2 genau richtig! 🙌 \nHier erweiterst du dein Repertoire und lernst spannende Semi-Basics und neue Konzepte wie Rock’n’Go oder Extension kennen. \nAlle 2 Wochen einsteigen\, gemeinsam tanzen\, Neues ausprobieren und dabei immer sicherer auf der Tanzfläche werden. 🕺💃 \n👉 Du bist dir noch nicht sicher? Komm einfach zu einer Schnupperstunde vorbei!
 URL:https://westiecommunity.de/event/wcs-level-2-paderborn/2027-01-21/
 LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270121T201500
+DTEND;TZID=Europe/Berlin:20270121T220000
+DTSTAMP:20261126T075708Z
+CREATED:20260917T082430Z
+LAST-MODIFIED:20261126T075708Z
+UID:10003623-1800562500-1800568800@westiecommunity.de
+SUMMARY:Weekly Social bei Westiefeld
+DESCRIPTION:Einmal die Woche lädt Westiefeld nach ihren Kursen ein zum Social ins Haus Wellensiek im Bielefelder Westen. \nDie Idee: Üben\, Austauschen und Tanzen – ganz unkompliziert. \nGäste sind dabei immer herzlich willkommen!
+URL:https://westiecommunity.de/event/weekly-social-bei-westiefeld-6/2027-01-21/
+LOCATION:Haus Wellensiek\, Wellensiek 108A\, Bielefeld\, NRW\, 33619\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270121T203000
+DTEND;TZID=Europe/Berlin:20270121T233000
+DTSTAMP:20261107T170717Z
+CREATED:20260724T082039Z
+LAST-MODIFIED:20261107T170717Z
+UID:10003184-1800563400-1800574200@westiecommunity.de
+SUMMARY:Weekly Social Night
+DESCRIPTION:Lust auf eine kleine Wochen-Dosis West Coast Swing?\nDonnerstagabend ist unsere Community-Zeit – offen für alle\, die tanzen wollen.\nAb 20:30 Uhr starten wir mit unserer Social Class:\nEin All-Level-Workshop\, bei dem du spontan dazukommen kannst\, ganz ohne Anmeldung oder Mitgliedschaft.\nWir greifen Basics auf\, bauen kleine Variationen ein oder widmen uns einem Fokus-Thema. Ideal\, um etwas Neues zu lernen oder bekannte Elemente nochmal mit frischem Blick zu üben. \nUnd danach?\nAb 21:30 Uhr gehört die Tanzfläche euch.\nZum Üben\, Tanzen\, Zusehen\, Quatschen oder einfach für einen schönen Abend mit Musik und netten Menschen.\nAlle Level\, alle Rollen\, alle willkommen. \n🗓 Jeden Donnerstag\n⏰ 20:30 Uhr Social Class\n⏰ 21:30–23:30 Uhr Social\n🏡 Tor28\, Machabäerstraße 28\, 50668 Köln \n💰 Social Class inkl. Social: 20 € (für Externe oder Mitglieder\, die immer mal spontan einen Kurs mehr machen möchten)\n💰 Nur Social: 5 € (kostenfrei für Mitglieder) \nBring dir gern was zu trinken mit\, alles andere ist schon da. Wir freuen uns auf dich!
+URL:https://westiecommunity.de/event/weekly-social-night/2027-01-21/
+LOCATION:Tor 28\, Machabäerstr. 28\, Köln\, NRW\, 50668\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270121T210000
+DTEND;TZID=Europe/Berlin:20270121T230000
+DTSTAMP:20261020T114431Z
+CREATED:20260627T084109Z
+LAST-MODIFIED:20261020T114431Z
+UID:10006074-1800565200-1800572400@westiecommunity.de
+SUMMARY:West Coast Swing Social Dance
+DESCRIPTION:25.  Februar @ 21:00 - 23:00 Uhr\nDie wöchentliche WCS Party bei Dresen! \nBeginn 21 Uhr\nEnde 23 Uhr \nEintritt frei!
+URL:https://westiecommunity.de/event/west-coast-swing-social-dance-18/2027-01-21/
+LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
 END:VEVENT
 END:VCALENDAR
 END:VCALENDAR
