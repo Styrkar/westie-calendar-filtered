@@ -652,5 +652,31 @@ DESCRIPTION:25.  Februar @ 21:00 - 23:00 Uhr\nDie wöchentliche WCS Party bei Dr
 URL:https://westiecommunity.de/event/west-coast-swing-social-dance-18/2027-01-21/
 LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
 END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270123T163000
+DTEND;TZID=Europe/Berlin:20270123T193000
+DTSTAMP:20261004T115714Z
+CREATED:20260803T122922Z
+LAST-MODIFIED:20261004T115714Z
+UID:10003444-1800721800-1800732600@westiecommunity.de
+SUMMARY:Intensive: "Connection" mit Carsten und Bianca
+DESCRIPTION:für wen?\nWCS Mitglieder der Tanzschule Dresen ab Stufe 4/5 oder sehr ambitionierte Level-3-Tänzer:innen\n(nach Rücksprache mit den Tanzlehrern) \nExterne Tänzer:innen mit mindestens 2\,5 Jahren regelmäßigem West Coast Swing Unterricht \n---------- \nConnect. Communicate. Create. \nConnection ist mehr als nur Handkontakt. Sie ist die Grundlage dafür\, dass zwei Menschen im West Coast Swing wirklich miteinander tanzen können. \nIn diesem Intensive gehen wir zurück zu den Grundlagen einer guten Verbindung und bauen darauf auf: Wie entsteht klare Kommunikation zwischen Leader und Follower? Welche Rolle spielen Haltung\, Körperspannung\, Timing und Bodenarbeit? Und wie kannst du deine Connection nutzen\, um nicht nur bekannte Patterns\, sondern auch komplexere Bewegungen gemeinsam zu tanzen? \nDabei geht es nicht um „mehr fühlen“\, sondern um besser verstehen.\nWir schauen uns an\, wie du Verbindung bewusst aufbaust\, veränderst und nutzt – und wie daraus spannende Möglichkeiten für deinen Tanz entstehen. \nLeverage – mehr als nur Connection\nEin besonderer Fokus liegt dabei auf Leverage. Aber was bedeutet das eigentlich?\nBei einer klassischen Connection kann ein Impuls beispielsweise über Hand\, Arm und Körper weitergegeben werden. Bei Leverage wird die gesamte Körperorganisation wichtiger. \nPosition + Körpergewicht + Winkel + Gegenspannung = Leverage \nDadurch entsteht eine Verbindung\, die deutlich mehr Möglichkeiten bietet als einfach nur „Zug und Druck“.\nGerade bei Leans\, Dips und Monkey Bars wird Leverage interessant. Diese Bewegungen funktionieren nicht gut\, wenn einer einfach nur zieht und der andere sich irgendwie hineinfallen lässt. Beide Partner müssen verstehen\, was mit dem eigenen Körper und dem gemeinsamen Gleichgewicht passiert: \nWo befindet sich mein Schwerpunkt?\nIn welchem Winkel stehe ich zum Partner?\nWie viel Spannung brauche ich?\nWo gebe ich nach und wo bleibe ich stabil?\nWie nutze ich den Boden?\nWie kann ich die Bewegung meines Partners unterstützen?\nUnd wie komme ich kontrolliert und sicher wieder heraus?\nSo wird aus einem vermeintlichen „Fancy Move“ eine technisch nachvollziehbare Form von Connection. \nWas dich erwartet\nConnection Basics – Haltung\, Körperspannung\, Bodenarbeit und Partnerwahrnehmung\nLead & Follow – klare Impulse geben und differenziert darauf reagieren\nLeverage – Connection erweitern und für komplexere Bewegungen nutzen\nLeans\, Dips & Monkey Bars – Balance\, Kontrolle und gemeinsame Bewegung technisch verstehen und sicher umsetzen\nConnection als Kommunikation – ein gemeinsames Gespräch statt einseitiger Führung\nMusikalische Anwendung – Connection nutzen\, um gemeinsam auf Akzente\, Dynamik und musikalische Ideen zu reagieren\nTransfer in den Social Dance – das Gelernte direkt in deinen eigenen Tanz bringen\nDabei bleibt es nicht bei Erklärungen: Wir probieren aus\, üben gemeinsam und setzen die jeweilige Technik direkt in Bewegung um. Du lernst also nicht erst eine Technik und bekommst später einen Move dazu – Technik und Anwendung gehören direkt zusammen. \nFür alle\, die ...\n... ihre Connection nicht nur besser fühlen\, sondern besser verstehen möchten.\n... klarer kommunizieren\, schneller reagieren und gemeinsam musikalischer tanzen möchten.\n... wissen wollen\, wie Leverage funktioniert und welche Möglichkeiten daraus entstehen.\n... Lust auf Leans\, Dips und Monkey Bars haben – aber nicht einfach nur Bewegungen nachmachen\, sondern verstehen wollen\, was dahintersteckt.\nDenn ein Fancy Move ist nur dann wirklich fancy\, wenn beide wissen\, was sie tun.
+URL:https://westiecommunity.de/event/intensive-connection-mit-carsten-und-bianca-2/
+LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270123T193000
+DTEND;TZID=Europe/Berlin:20270123T233000
+DTSTAMP:20261116T173040Z
+CREATED:20260927T062259Z
+LAST-MODIFIED:20261116T173040Z
+UID:10005268-1800732600-1800747000@westiecommunity.de
+SUMMARY:Saturday Swing Party
+DESCRIPTION:West Coast Swing Social Dance Night.\nTanzen\, üben und feiern mit guter Musik auf dem Dancefloor. \nEinlass ab Beginn 19.30 Uhr / Ende 23.30 Uhr\nEintritt Dresen Mitglieder 6 €/ Gäste 8 € \nWir freuen uns auf Euch!
+URL:https://westiecommunity.de/event/saturday-swing-party-13/
+LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
+END:VEVENT
 END:VCALENDAR
 END:VCALENDAR
