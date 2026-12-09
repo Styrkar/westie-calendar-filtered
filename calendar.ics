@@ -318,12 +318,12 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T233000
-DTSTAMP:20260917T082538Z
+DTSTAMP:20261208T142859Z
 CREATED:20260917T082538Z
-LAST-MODIFIED:20260917T082538Z
+LAST-MODIFIED:20261208T142859Z
 UID:10003608-1797706800-1797723000@westiecommunity.de
-SUMMARY:Saturday Swing Party
-DESCRIPTION:West Coast Swing Social Dance Night.\nTanzen\, üben und feiern mit guter Musik auf dem Dancefloor. \nEinlass ab Beginn 19.00 Uhr / Ende 23.30 Uhr\nEintritt Dresen Mitglieder 6 €/ Gäste 8 € \nWir freuen uns auf Euch!
+SUMMARY:🎄West Coast Swing - Christmas Party Night XXL
+DESCRIPTION:we love west coast swing!  \n🎄West Coast Swing - Christmas Party Night XXL in 2 Sälen! \nSaal 1\nab 19 Uhr\nWCS Party\nregulär Eintritt 6 € Mitglieder\, 8 € Gäste\n‼️Gratis mit Huckepack-Aktion für Dresen Mitglieder! \nSaal 2\n19.00 - 20.30 Uhr\nWCS Beginner Crashkurs\nKurshonorar 35 €/Person\n(Gerne Freunden und Bekannten Bescheid geben!!!) \nGlühwein/Punsch Special: Tasse € 2\,50\nWeihnachtsgebäck & Drinks an der Bar; weihnachtliche Deko\,\nAperol Spritz\, Lillet Wild Berry und vieles mehr ... \nWir freuen uns auf einen tollen Abend mit vielen bekannten und neuen Gesichtern! \nEuer Dresen Team
 URL:https://westiecommunity.de/event/saturday-swing-party-12/
 LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
 END:VEVENT
@@ -678,5 +678,18 @@ DESCRIPTION:West Coast Swing Social Dance Night.\nTanzen\, üben und feiern mit 
 URL:https://westiecommunity.de/event/saturday-swing-party-13/
 LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
 END:VEVENT
-END:VCALENDAR
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270124T130000
+DTEND;TZID=Europe/Berlin:20270124T180000
+DTSTAMP:20261116T065942Z
+CREATED:20261116T065942Z
+LAST-MODIFIED:20261116T065942Z
+UID:10006869-1800795600-1800813600@westiecommunity.de
+SUMMARY:Beginners Day bei Westiefeld
+DESCRIPTION:Du wohnst in Bielefeld oder Umgebung und möchtest West Coast Swing lernen und direkt richtig einsteigen? Dann ist der Beginners Day von Westiefeld genau das Richtige für dich! \nWestiefeld bietet einen intensiven Einsteiger-Workshop mit vier Stunden Unterricht an. Franzi und Marvin vermitteln die Grundlagen von West Coast Swing – von den ersten Schritten über Connection bis hin zu Führen und Folgen. Ziel ist es\, dass du am Ende des Tages bereits deine ersten Tänze selbstständig tanzen kannst. \nVorkenntnisse sind nicht erforderlich. Durch regelmäßigen Partnerwechsel kannst du auch ohne feste Tanzpartner teilnehmen. Die Tanzrolle ist frei wählbar. \nAlle weiteren Informationen zum Ablauf\, zu den Preisen und zur Anmeldung findest du auf der Website von Westiefeld.
+URL:https://westiecommunity.de/event/beginners-day-bei-westiefeld-2/
+LOCATION:Haus Wellensiek\, Wellensiek 108A\, Bielefeld\, NRW\, 33619\, Germany
+END:VEVENT
+
 END:VCALENDAR
