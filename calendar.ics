@@ -4,32 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261209T210000
-DTEND;TZID=Europe/Berlin:20261209T220000
-DTSTAMP:20261013T082151Z
-CREATED:20260927T062351Z
-LAST-MODIFIED:20261013T082151Z
-UID:10005279-1796850000-1796853600@westiecommunity.de
-SUMMARY:Mini Social
-DESCRIPTION:Immer mittwochs 1 Stunde Mini Social ab 21:00 Uhr!
-URL:https://westiecommunity.de/event/mini-social/2026-12-09/
-LOCATION:kx Kochtokrax Unna\, Südring 31\, Unna\, NRW\, 59423\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261210T194500
-DTEND;TZID=Europe/Berlin:20261210T204500
-DTSTAMP:20261026T122127Z
-CREATED:20261006T180136Z
-LAST-MODIFIED:20261026T122127Z
-UID:10005798-1796931900-1796935500@westiecommunity.de
-SUMMARY:WCS Level 2 | Paderborn
-DESCRIPTION:🔥 West Coast Swing Level 2 – du willst mehr? \nDich hat das WCS-Fieber gepackt? Die Basics wie Sugar Push\, Left Side Pass\, Underarm Turn und Whip sitzen schon und du hast Lust auf den nächsten Step? Dann bist du in Level 2 genau richtig! 🙌 \nHier erweiterst du dein Repertoire und lernst spannende Semi-Basics und neue Konzepte wie Rock’n’Go oder Extension kennen. \nAlle 2 Wochen einsteigen\, gemeinsam tanzen\, Neues ausprobieren und dabei immer sicherer auf der Tanzfläche werden. 🕺💃 \n👉 Du bist dir noch nicht sicher? Komm einfach zu einer Schnupperstunde vorbei!
-URL:https://westiecommunity.de/event/wcs-level-2-paderborn/2026-12-10/
-LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261210T201500
 DTEND;TZID=Europe/Berlin:20261210T220000
 DTSTAMP:20261126T075708Z
@@ -92,32 +66,6 @@ SUMMARY:WCS Social Paderborn - Übungsparty am Freitag
 DESCRIPTION:Euer Abend zum Üben\, Connecten\, und natürlich Tanzen. Wir freuen uns auf euch!\nEine große Getränkeauswahl gibt es in unserem Dance Inn. \nEintritt: Abendkasse
 URL:https://westiecommunity.de/event/wcs-social-uebungsparty-am-freitag/2026-12-11/
 LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261213T110000
-DTEND;TZID=Europe/Berlin:20261213T123000
-DTSTAMP:20260914T175422Z
-CREATED:20260914T175422Z
-LAST-MODIFIED:20260914T175422Z
-UID:10003566-1797159600-1797165000@westiecommunity.de
-SUMMARY:WCS Themenworkshop Stufe 2
-DESCRIPTION:Trainer Nina und Michael\nTeilnahmevoraussetzung: Basics müssen beherrscht werden
-URL:https://westiecommunity.de/event/wcs-themenworkshop-stufe-2-2/2026-12-13/
-LOCATION:1. Rock ‘n’ Roll-Club Düren\, Mariaweilerstr. 30\, Düren\, NRW\, 52349\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261213T123000
-DTEND;TZID=Europe/Berlin:20261213T140000
-DTSTAMP:20260914T175422Z
-CREATED:20260914T175422Z
-LAST-MODIFIED:20260914T175422Z
-UID:10003570-1797165000-1797170400@westiecommunity.de
-SUMMARY:WCS Themenworkshop Stufe 3
-DESCRIPTION:Trainer Nina und Michael\nTeilnahmevoraussetzung: Mindestens 1 Jahr Erfahrung
-URL:https://westiecommunity.de/event/wcs-themenworkshop-stufe-3-2/2026-12-13/
-LOCATION:1. Rock ‘n’ Roll-Club Düren\, Mariaweilerstr. 30\, Düren\, NRW\, 52349\, Germany
 END:VEVENT
 
 BEGIN:VEVENT
@@ -329,6 +277,19 @@ LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 4047
 END:VEVENT
 
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20261220T110000
+DTEND;TZID=Europe/Berlin:20261220T123000
+DTSTAMP:20261210T160438Z
+CREATED:20260914T175422Z
+LAST-MODIFIED:20261210T160438Z
+UID:10006913-1797764400-1797769800@westiecommunity.de
+SUMMARY:WCS Themenworkshop Stufe 2
+DESCRIPTION:Trainer Nina und Michael\nTeilnahmevoraussetzung: Basics müssen beherrscht werden
+URL:https://westiecommunity.de/event/wcs-themenworkshop-stufe-2-2/2026-12-20/
+LOCATION:1. Rock ‘n’ Roll-Club Düren\, Mariaweilerstr. 30\, Düren\, NRW\, 52349\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261220T120000
 DTEND;TZID=Europe/Berlin:20261220T160000
 DTSTAMP:20260218T124401Z
@@ -339,6 +300,19 @@ SUMMARY:WCS Christmas Brunch
 DESCRIPTION:Wir laden dich ein zu unserem Christmas Special Brunch ❄️☃️✨ \n📅 Sonntag\, 20. Dezember\, 12 -16 Uhr\n📍 Tanzraum Zentrum – Salierring 33\, 50677 Köln \nGute Laune\, gute Musik und und eine herzliche Community erwarten dich. Lass uns tanzen\, lachen und connecten – West Coast Swing Social im Tanzraum! \nZum Jahresausklang bieten wir Punsch und weihnachtliche Snacks!\nWir freuen uns auf einen letzten Brunch für 2026 mit euch🎄🫶🏻
 URL:https://westiecommunity.de/event/wcs-christmas-brunch/
 LOCATION:tanzraum @ Salierring 33\, Salierring 33\, Köln\, NRW\, 50677\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20261220T123000
+DTEND;TZID=Europe/Berlin:20261220T140000
+DTSTAMP:20261210T160506Z
+CREATED:20260914T175422Z
+LAST-MODIFIED:20261210T160506Z
+UID:10006914-1797769800-1797775200@westiecommunity.de
+SUMMARY:WCS Themenworkshop Stufe 3
+DESCRIPTION:Trainer Nina und Michael\nTeilnahmevoraussetzung: Mindestens 1 Jahr Erfahrung
+URL:https://westiecommunity.de/event/wcs-themenworkshop-stufe-3-2/2026-12-20/
+LOCATION:1. Rock ‘n’ Roll-Club Düren\, Mariaweilerstr. 30\, Düren\, NRW\, 52349\, Germany
 END:VEVENT
 
 BEGIN:VEVENT
@@ -690,6 +664,19 @@ SUMMARY:Beginners Day bei Westiefeld
 DESCRIPTION:Du wohnst in Bielefeld oder Umgebung und möchtest West Coast Swing lernen und direkt richtig einsteigen? Dann ist der Beginners Day von Westiefeld genau das Richtige für dich! \nWestiefeld bietet einen intensiven Einsteiger-Workshop mit vier Stunden Unterricht an. Franzi und Marvin vermitteln die Grundlagen von West Coast Swing – von den ersten Schritten über Connection bis hin zu Führen und Folgen. Ziel ist es\, dass du am Ende des Tages bereits deine ersten Tänze selbstständig tanzen kannst. \nVorkenntnisse sind nicht erforderlich. Durch regelmäßigen Partnerwechsel kannst du auch ohne feste Tanzpartner teilnehmen. Die Tanzrolle ist frei wählbar. \nAlle weiteren Informationen zum Ablauf\, zu den Preisen und zur Anmeldung findest du auf der Website von Westiefeld.
 URL:https://westiecommunity.de/event/beginners-day-bei-westiefeld-2/
 LOCATION:Haus Wellensiek\, Wellensiek 108A\, Bielefeld\, NRW\, 33619\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270127T210000
+DTEND;TZID=Europe/Berlin:20270127T220000
+DTSTAMP:20261013T082151Z
+CREATED:20260927T062351Z
+LAST-MODIFIED:20261013T082151Z
+UID:10005284-1801083600-1801087200@westiecommunity.de
+SUMMARY:Mini Social
+DESCRIPTION:Immer mittwochs 1 Stunde Mini Social ab 21:00 Uhr!
+URL:https://westiecommunity.de/event/mini-social/2027-01-27/
+LOCATION:kx Kochtokrax Unna\, Südring 31\, Unna\, NRW\, 59423\, Germany
 END:VEVENT
 
 END:VCALENDAR
