@@ -4,32 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261211T203000
-DTEND;TZID=Europe/Berlin:20261211T233000
-DTSTAMP:20261204T073713Z
-CREATED:20261204T073713Z
-LAST-MODIFIED:20261204T073713Z
-UID:10006879-1797021000-1797031800@westiecommunity.de
-SUMMARY:Double Decker Dance - Practice Evening
-DESCRIPTION:💃🕺DOUBLE DECKER DANCE💃🕺\nPractice Evening \nDieses Mal:\nWEST COAST SWING — LINDYHOP \nUnser Motto:\nEINFACH mal ins Wochenende tanzen. \n✨Special:\n20:30 Uhr Schnupper Workshops\nSaal 1 Lindyhop mit Caro & Uwe\nSaal 2 West Coast Swing mit Katrin \n✨Diese Practice bietet eine Plattform\, das Erlernte und seine Szene Tänze zu festigen. \n✨2 Floors mit 2 unterschiedlichen Tanzstilen (siehe Flyer)\n- tanzen auf ZWEI Tanzflächen ✨ \nVon 21:00 - 0:00 Uhr läd nicht nur die Tanzfläche zum tanzen sondern auch unser gemütlicher Barbereich zum Erfrischen und Verweilen ein. \nWir freuen uns auf euch 🤗 \nWo?\nTanzschule Husemeyer\nSalzmannstraße 56a\n48147 Münster \nPractice Start auf 2 Floors 21 Uhr\nEnde 0 Uhr\nEintritt 7\,50 €\n(1 Getränk im Wert von 3\,50 € inklusive) \n🥤Bitte keine eigenen Getränke mitbringen. \n(Alle Informationen unter Vorbehalt - Änderungen möglich).
-URL:https://westiecommunity.de/event/double-decker-dance-practice-evening-7/
-LOCATION:ADTV - Tanzschule Husemeyer\, Salzmannstraße 56a\, Münster\, NRW\, 48147\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261211T204500
-DTEND;TZID=Europe/Berlin:20261211T233000
-DTSTAMP:20261102T142404Z
-CREATED:20261006T180226Z
-LAST-MODIFIED:20261102T142404Z
-UID:10006849-1797021900-1797031800@westiecommunity.de
-SUMMARY:WCS Social Paderborn - Übungsparty am Freitag
-DESCRIPTION:Euer Abend zum Üben\, Connecten\, und natürlich Tanzen. Wir freuen uns auf euch!\nEine große Getränkeauswahl gibt es in unserem Dance Inn. \nEintritt: Abendkasse
-URL:https://westiecommunity.de/event/wcs-social-uebungsparty-am-freitag/2026-12-11/
-LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261213T201500
 DTEND;TZID=Europe/Berlin:20261213T214500
 DTSTAMP:20260803T122949Z
@@ -368,6 +342,19 @@ LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 4047
 END:VEVENT
 
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270108T204500
+DTEND;TZID=Europe/Berlin:20270108T233000
+DTSTAMP:20261212T170302Z
+CREATED:20261006T180226Z
+LAST-MODIFIED:20261212T170302Z
+UID:10006915-1799441100-1799451000@westiecommunity.de
+SUMMARY:WCS Social Paderborn - Übungsparty am Freitag
+DESCRIPTION:Euer Abend zum Üben\, Connecten\, und natürlich Tanzen. Wir freuen uns auf euch!\nEine große Getränkeauswahl gibt es in unserer hauseigenen Bar "Dance Inn". \nEintritt: Abendkasse
+URL:https://westiecommunity.de/event/wcs-social-uebungsparty-am-freitag/2027-01-08/
+LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20270109T184500
 DTEND;TZID=Europe/Berlin:20270109T200000
 DTSTAMP:20261110T095800Z
@@ -653,4 +640,17 @@ URL:https://westiecommunity.de/event/wcs-level-2-paderborn/2027-01-28/
 LOCATION:Tanzschule Stüwe-Weissenberg Paderborn\, Neuhäuser Straße 28 – 30\, Paderborn\, NRW\, 33102\, Germany
 END:VEVENT
 
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270128T201500
+DTEND;TZID=Europe/Berlin:20270128T220000
+DTSTAMP:20261126T075708Z
+CREATED:20260917T082430Z
+LAST-MODIFIED:20261126T075708Z
+UID:10003624-1801167300-1801173600@westiecommunity.de
+SUMMARY:Weekly Social bei Westiefeld
+DESCRIPTION:Einmal die Woche lädt Westiefeld nach ihren Kursen ein zum Social ins Haus Wellensiek im Bielefelder Westen. \nDie Idee: Üben\, Austauschen und Tanzen – ganz unkompliziert. \nGäste sind dabei immer herzlich willkommen!
+URL:https://westiecommunity.de/event/weekly-social-bei-westiefeld-6/2027-01-28/
+LOCATION:Haus Wellensiek\, Wellensiek 108A\, Bielefeld\, NRW\, 33619\, Germany
+END:VEVENT
+END:VCALENDAR
 END:VCALENDAR
