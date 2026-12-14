@@ -4,32 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261213T190000
-DTEND;TZID=Europe/Berlin:20261213T220000
-DTSTAMP:20261213T113915Z
-CREATED:20261213T113915Z
-LAST-MODIFIED:20261213T113915Z
-UID:10006919-1797188400-1797199200@westiecommunity.de
-SUMMARY:Cozy Sunday Social ✨❄️
-DESCRIPTION:Ein gemütlicher Social Tanzabend am Sonntag Abend erwartet euch! ❄️☃️✨ \n📅 Sonntag\, 13. Dezember\, 19 - 22 Uhr\n📍 Tanzraum Zentrum – Salierring 33\, 50677 Köln \n💰 7€ (tanzraum Mitglieder 5€) \nGute Laune\, gute Musik und und eine herzliche Community erwarten dich. Lass uns tanzen\, lachen und connecten – West Coast Swing Social im Tanzraum! \nWir freuen uns auf euch!
-URL:https://westiecommunity.de/event/cozy-sunday-social-%e2%9c%a8%e2%9d%84%ef%b8%8f/
-LOCATION:tanzraum @ Salierring 33\, Salierring 33\, Köln\, NRW\, 50677\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261213T201500
-DTEND;TZID=Europe/Berlin:20261213T214500
-DTSTAMP:20260803T122949Z
-CREATED:20260803T122949Z
-LAST-MODIFIED:20260803T122949Z
-UID:10003442-1797192900-1797198300@westiecommunity.de
-SUMMARY:Sunday Swing (All Level) "Xmas-Special" mit Bianca & Carsten
-DESCRIPTION:Unser beliebtes Xmas Special geht in die nächste Runde. Ein bisschen Weihnachtsmusik\, coole Moves und viel Spaß...\nVorraussetzungen: ab Stufe 2 (Dresen) oder alle Basics auf Abruf tanzbar.\nDauer: 90 Min.\, Workshopgebühr: € 29/Person\nWCS Clubmitglieder erhalten 50% Rabatt\nWir freuen uns auf Eure Reservierung!
-URL:https://westiecommunity.de/event/sunday-swing-all-level-xmas-special-mit-bianca-carsten-2/
-LOCATION:Tanzschule Dresen\, Duisburger Strasse 93-95\, Düsseldorf\, NRW\, 40479\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261214T210000
 DTEND;TZID=Europe/Berlin:20261214T233000
 DTSTAMP:20260215T193355Z
@@ -201,12 +175,12 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261219T183000
 DTEND;TZID=Europe/Berlin:20261219T235500
-DTSTAMP:20260618T080030Z
+DTSTAMP:20261213T212825Z
 CREATED:20260618T080030Z
-LAST-MODIFIED:20260618T080030Z
+LAST-MODIFIED:20261213T212825Z
 UID:10003110-1797705000-1797724500@westiecommunity.de
 SUMMARY:"PottSwing" - Workshop + Practice-Night
-DESCRIPTION:Unsere Event-Reihe "PottSwing" bringt regelmäßig frischen Schwung in wechselnde Locations im ganzen Ruhrgebiet. Wir freuen uns riesig darauf\, Westies aus dem ganzen Ruhrgebiet (und immer öfter darüber hinaus) zu begrüßen und euch mit inspirierenden Workshops sowie einer fröhlich-ausgelassenen Practice-Night einen unvergesslichen Tanzabend zu schenken. Kommt vorbei und tanzt mit uns! \n📢 ZEITPLAN\nab 18:30 Uhr: Workshop "Neue Figur"\nab 20:00 Uhr: Practice-Night \n📢 WORKSHOP-VORAUSSETZUNG\nDieser Workshop ist für alle Westies geeignet\, welche die Figuren Sugar Push\, Left Side Pass und Underarm Turn frei kombinieren und sicher tanzen können. Zur Practice-Night sind selbstverständlich alle herzlich willkommen! \n📢 TICKETS\nWorkshop + Practice-Night:\nab 24 €/Person \nPractice-Night:\nab 10 €/Person
+DESCRIPTION:Unsere Event-Reihe "PottSwing" bringt regelmäßig frischen Schwung in wechselnde Locations im ganzen Ruhrgebiet. Wir freuen uns riesig darauf\, Westies aus dem ganzen Ruhrgebiet (und immer öfter darüber hinaus) zu begrüßen und euch mit inspirierenden Workshops sowie einer fröhlich-ausgelassenen Practice-Night einen unvergesslichen Tanzabend zu schenken. Kommt vorbei und tanzt mit uns! \n📢 ZEITPLAN\nab 18:30 Uhr: Workshop "Neue Figur"\nab 20:00 Uhr: Practice-Night \n📢 WORKSHOP-VORAUSSETZUNG\nDieser Workshop ist für alle Westies geeignet\, welche die Figuren Sugar Push\, Left Side Pass und Underarm Turn frei kombinieren und sicher tanzen können. Zur Practice-Night sind selbstverständlich alle herzlich willkommen! \n📢 TICKETS\nWorkshop + Practice-Night:\nab 24 €/Person \nPractice-Night:\n10 €/Person
 URL:https://westiecommunity.de/event/pottswing-workshop-practice-night-20/
 LOCATION:Tanzlocation Phönix\, Am Poter (Beachte unsere Anfahrt-Tipps!)\, Bochum\, NRW\, 44879\, Germany
 END:VEVENT
@@ -704,5 +678,18 @@ DESCRIPTION:Auch 2027 geht der Saturday Swing in Bielefeld weiter! 🥳 \nAm Sam
 URL:https://westiecommunity.de/event/saturday-swing-bei-westiefeld-2/
 LOCATION:AlarmTheater\, Gustav-Adolf-Straße 17\, Bielefeld\, NRW\, 33615\, Germany
 END:VEVENT
-END:VCALENDAR
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270130T183000
+DTEND;TZID=Europe/Berlin:20270131T010000
+DTSTAMP:20261204T085315Z
+CREATED:20260427T085804Z
+LAST-MODIFIED:20261204T085315Z
+UID:10006882-1801333800-1801357200@westiecommunity.de
+SUMMARY:West Coast Swing mit Patricia & Markus
+DESCRIPTION:𝐖𝐞𝐬𝐭 𝐂𝐨𝐚𝐬𝐭 𝐒𝐰𝐢𝐧𝐠 mit Patricia & Markus \n18:30 Anfänger Workshop (first steps)\n19:30 Fortgeschrittene Workshop\n20:45 All-Level Workshop \nParty:\n21:45 - Open End Party \n❗️𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐈𝐧𝐟𝐨 𝐅𝐨𝐫𝐭𝐠𝐞𝐬𝐜𝐡𝐫𝐢𝐭𝐭𝐞𝐧𝐞𝐧 𝐖𝐨𝐫𝐤𝐬𝐡𝐨𝐩❗️\nWenn du noch nicht so lange tanzt\, bring bitte einen festen Trainingspartner mit\, ohne zu tauschen – so bleibt die Gruppe homogen.\nDu fühlst dich wohler mit einem festen Partner? Kein Problem! Mach das so – so holst du das Beste für dich raus!\nWir freuen uns auf eine tolle Zeit mit euch. \nTEILNAHMEINFOS\n✔️ Auch ohne festen Tanzpartner möglich\n✔️ Keine Anmeldung notwendig\n✔️ Einfach kommen \nSommermonate: Das Max7 hat eine hervorragende Klimaanlage und wir freuen uns auf euch! \nPREISE\n▶︎ Anfänger + Party 18€\n▶︎ Fullpass 25€\n▶︎ Tanzparty 10€\n▶︎ Spezialflatmitglieder Fullpass: 15€ \nPARKEN\n🚗🚕🚌 Stadthaus Parkhaus\, Weiherstraße\, 53111 Bonn\n▶︎ ab 19 Uhr nur 1€ die Stunde\, maximal 3€ Euro für die ganze Nacht.\n▶︎ 5-7 Gehminuten entfernt! 🚗🚕🚌
+URL:https://westiecommunity.de/event/west-coast-swing-mit-patricia-markus/2027-01-30/
+LOCATION:Tanzschule Max7\, Maxstraße 7\, Bonn\, NRW\, 53111\, Germany
+END:VEVENT
+
 END:VCALENDAR
