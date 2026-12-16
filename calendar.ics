@@ -240,11 +240,11 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20270101T190000
 DTEND;TZID=Europe/Berlin:20270101T233000
-DTSTAMP:20261215T140257Z
+DTSTAMP:20261216T145516Z
 CREATED:20261215T140256Z
-LAST-MODIFIED:20261215T140257Z
+LAST-MODIFIED:20261216T145516Z
 UID:10000621-1798830000-1798846200@westiecommunity.de
-SUMMARY:WCS Practice Night
+SUMMARY:W̶C̶S̶ ̶P̶r̶a̶c̶t̶i̶c̶e̶ ̶N̶i̶g̶h̶t̶
 DESCRIPTION:Am 1. Freitag im Monat findet unsere Practice Night mit Fortgeschrittenen-Workshop statt. \nWorkshop ab 19:00 Uhr (Voraussetzung: Five Basics). \nUm 20:00 Uhr startet dann die Party.
 URL:https://westiecommunity.de/event/wcs-und-zouk-practice-night-2-areas-3/
 LOCATION:Dance Fusion Aachen\, Adalbertsteinweg 208\, Aachen\, NRW\, 52066\, Germany
