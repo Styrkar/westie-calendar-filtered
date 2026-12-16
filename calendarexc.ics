@@ -4,45 +4,6 @@ PRODID:-//Excluded Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261215T190000
-DTEND;TZID=Europe/Berlin:20261215T200000
-DTSTAMP:20261020T131728Z
-CREATED:20261006T180136Z
-LAST-MODIFIED:20261020T131728Z
-UID:10004230-1797361200-1797364800@westiecommunity.de
-SUMMARY:WCS Level 2 | Wuppertal
-DESCRIPTION:Unsere regelmäßigen Kursen sind wie folgt aufgeteilt: \n• Im Level 1 lernst Du in 6 x 60 Minuten alle wichtigen Basics – von Left Side Pass bis Whip – und außerdem den besonderen „West Coast Swing-Spirit” kennen. Danach kannst Du direkt weiter in den Level 2! \n• Im Level 2 lernst Du über mehrere Monate weitere fortgeschrittene Basics wie Verlängerungen\, Inside Turns\, Rock'n'Gos und mehr kennen. Durch unser flexibles Kursysstem gilt ab hier: Der Einstieg ist jederzeit möglich. \n• Im Level 3 kommen dann fortlaufend neue Elemente\, Figuren & Technik hinzu. Der Einstieg ist jederzeit möglich. \nFür die Kurse benötigst Du keine feste Tanzpartnerin oder Tanzpartner! Aufgrund unseres flexiblen Kurssystems bist Du auch nicht an einen bestimmten Wochentag gebunden\, sondern kannst flexibel wechselnde oder auch mehrere der verfügbaren Kurstage pro Woche besuchen. \nIn einer Woche werden pro Level an allen Tagen die gleichen Inhalte unterrichtet. Du kannst also selbst entscheiden\, wann und wie oft Du kommen möchtest.
-URL:https://westiecommunity.de/event/wcs-level-2-wuppertal-2/2026-12-15/
-LOCATION:ADTV Tanzschule Schäfer-Koch\, Laurentiusstr. 27\, Wuppertal\, NRW\, 42103\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261215T200000
-DTEND;TZID=Europe/Berlin:20261215T210000
-DTSTAMP:20261020T132018Z
-CREATED:20261006T180136Z
-LAST-MODIFIED:20261020T132018Z
-UID:10003968-1797364800-1797368400@westiecommunity.de
-SUMMARY:WCS Level 3 | Wuppertal
-DESCRIPTION:Unsere regelmäßigen Kursen sind wie folgt aufgeteilt: \n• Im Level 1 lernst Du in 6 x 60 Minuten alle wichtigen Basics – von Left Side Pass bis Whip – und außerdem den besonderen „West Coast Swing-Spirit” kennen. Danach kannst Du direkt weiter in den Level 2! \n• Im Level 2 lernst Du über mehrere Monate weitere fortgeschrittene Basics wie Verlängerungen\, Inside Turns\, Rock'n'Gos und mehr kennen. Durch unser flexibles Kursysstem gilt ab hier: Der Einstieg ist jederzeit möglich. \n• Im Level 3 kommen dann fortlaufend neue Elemente\, Figuren & Technik hinzu. Der Einstieg ist jederzeit möglich. \nFür die Kurse benötigst Du keine feste Tanzpartnerin oder Tanzpartner! Aufgrund unseres flexiblen Kurssystems bist Du auch nicht an einen bestimmten Wochentag gebunden\, sondern kannst flexibel wechselnde oder auch mehrere der verfügbaren Kurstage pro Woche besuchen. \nIn einer Woche werden pro Level an allen Tagen die gleichen Inhalte unterrichtet. Du kannst also selbst entscheiden\, wann und wie oft Du kommen möchtest.
-URL:https://westiecommunity.de/event/wcs-level-3-wuppertal/2026-12-15/
-LOCATION:ADTV Tanzschule Schäfer-Koch\, Laurentiusstr. 27\, Wuppertal\, NRW\, 42103\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261215T211500
-DTEND;TZID=Europe/Berlin:20261215T220000
-DTSTAMP:20261213T113948Z
-CREATED:20261213T113948Z
-LAST-MODIFIED:20261213T113948Z
-UID:10006920-1797369300-1797372000@westiecommunity.de
-SUMMARY:🏋️‍♂️ Practice Time @tanzraum 🤸🏽‍♀️
-DESCRIPTION:Ihr sucht eine Möglichkeit das Gelernte aus unserem Unterricht zu üben? Ihr habt eine Frage\, für die in der Stunde keine Zeit mehr war? Ihr sucht einen Ort\, um noch eine paar Mal die neue Figur zu wiederholen oder gar was Neues auszuprobieren? Ihr braucht guten Boden und Spiegel zum Üben\, aber ihr wisst nicht wo\, oder wie? \n✨Die Lösung ist hier!✨ \nWir haben für euch eine dedizierte Practice Time am Dienstag Abend eingerichtet. Direkt im Anschluss an unseren Level 1 um 21:15 Uhr am Dienstag im Tor 28 laden wir euch ein mit uns zu üben! Es läuft Musik\, und wir sind da\, um Fragen zu beantworten und euch mit eurer eigenen Tanzreise weiterzuhelfen. Das Beste daran? Es ist kostenlos für alle tanzraum All-Dance Premium Flatrate Mitglieder! Ich habt eine andere Buchungsmethode\, oder möchtet einen Übungspartner von außerhalb mitbringen? Bucht die Practice Time für 4€ über die Eversprots App dazu! \nDie Facts\n📅 Di\, 21:15 - 22:00 Uhr\n📍 Tor28\, Machabäerstraße 28\, 50668 Köln\n✅ Kostenlos mit All-Dance Flat oder 4€\nEin/e tanzraum Trainer/in ist für Fragen und Hilfestellung anwesend\, es findet aber kein regulärer Unterricht statt. \n#Nächste Termine#\n15.12.2026 - Buchungslink https://www.eversports.de/activity/9bdd6b58-c9e4-4b8e-8cb5-f98dae63efc2
-URL:https://westiecommunity.de/event/%f0%9f%8f%8b%ef%b8%8f%e2%99%82%ef%b8%8f-practice-time-tanzraum-%f0%9f%a4%b8%f0%9f%8f%bd%e2%99%80%ef%b8%8f/
-LOCATION:Tor 28\, Machabäerstr. 28\, Köln\, NRW\, 50668\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261216T203000
 DTEND;TZID=Europe/Berlin:20261216T223000
 DTSTAMP:20261213T192621Z
@@ -611,6 +572,45 @@ UID:10005025-1801408500-1801412100@westiecommunity.de
 SUMMARY:WCS Level 1 | Einsteiger | Wuppertal
 DESCRIPTION:Unsere regelmäßigen Kursen sind wie folgt aufgeteilt: \n• Im Level 1 lernst Du in 6 x 60 Minuten alle wichtigen Basics – von Left Side Pass bis Whip – und außerdem den besonderen „West Coast Swing-Spirit” kennen. Danach kannst Du direkt weiter in den Level 2! \n• Im Level 2 lernst Du über mehrere Monate weitere fortgeschrittene Basics wie Verlängerungen\, Inside Turns\, Rock'n'Gos und mehr kennen. Durch unser flexibles Kursysstem gilt ab hier: Der Einstieg ist jederzeit möglich. \n• Im Level 3 kommen dann fortlaufend neue Elemente\, Figuren & Technik hinzu. Der Einstieg ist jederzeit möglich. \nFür die Kurse benötigst Du keine feste Tanzpartnerin oder Tanzpartner! Aufgrund unseres flexiblen Kurssystems bist Du auch nicht an einen bestimmten Wochentag gebunden\, sondern kannst flexibel wechselnde oder auch mehrere der verfügbaren Kurstage pro Woche besuchen. \nIn einer Woche werden pro Level an allen Tagen die gleichen Inhalte unterrichtet. Du kannst also selbst entscheiden\, wann und wie oft Du kommen möchtest.
 URL:https://westiecommunity.de/event/wcs-level-1-einsteiger-wuppertal/2027-01-31/
+LOCATION:ADTV Tanzschule Schäfer-Koch\, Laurentiusstr. 27\, Wuppertal\, NRW\, 42103\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270131T163000
+DTEND;TZID=Europe/Berlin:20270131T173000
+DTSTAMP:20261020T113841Z
+CREATED:20261006T180136Z
+LAST-MODIFIED:20261020T113841Z
+UID:10004762-1801413000-1801416600@westiecommunity.de
+SUMMARY:WCS Level 2 | Wuppertal
+DESCRIPTION:Unsere regelmäßigen Kursen sind wie folgt aufgeteilt: \n• Im Level 1 lernst Du in 6 x 60 Minuten alle wichtigen Basics – von Left Side Pass bis Whip – und außerdem den besonderen „West Coast Swing-Spirit” kennen. Danach kannst Du direkt weiter in den Level 2! \n• Im Level 2 lernst Du über mehrere Monate weitere fortgeschrittene Basics wie Verlängerungen\, Inside Turns\, Rock'n'Gos und mehr kennen. Durch unser flexibles Kursysstem gilt ab hier: Der Einstieg ist jederzeit möglich. \n• Im Level 3 kommen dann fortlaufend neue Elemente\, Figuren & Technik hinzu. Der Einstieg ist jederzeit möglich. \nFür die Kurse benötigst Du keine feste Tanzpartnerin oder Tanzpartner! Aufgrund unseres flexiblen Kurssystems bist Du auch nicht an einen bestimmten Wochentag gebunden\, sondern kannst flexibel wechselnde oder auch mehrere der verfügbaren Kurstage pro Woche besuchen. \nIn einer Woche werden pro Level an allen Tagen die gleichen Inhalte unterrichtet. Du kannst also selbst entscheiden\, wann und wie oft Du kommen möchtest.
+URL:https://westiecommunity.de/event/wcs-level-2-wuppertal/2027-01-31/
+LOCATION:ADTV Tanzschule Schäfer-Koch\, Laurentiusstr. 27\, Wuppertal\, NRW\, 42103\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270131T174500
+DTEND;TZID=Europe/Berlin:20270131T184500
+DTSTAMP:20261020T113844Z
+CREATED:20261006T180136Z
+LAST-MODIFIED:20261020T113844Z
+UID:10004499-1801417500-1801421100@westiecommunity.de
+SUMMARY:WCS Level 3 | Wuppertal
+DESCRIPTION:Unsere regelmäßigen Kursen sind wie folgt aufgeteilt: \n• Im Level 1 lernst Du in 6 x 60 Minuten alle wichtigen Basics – von Left Side Pass bis Whip – und außerdem den besonderen „West Coast Swing-Spirit” kennen. Danach kannst Du direkt weiter in den Level 2! \n• Im Level 2 lernst Du über mehrere Monate weitere fortgeschrittene Basics wie Verlängerungen\, Inside Turns\, Rock'n'Gos und mehr kennen. Durch unser flexibles Kursysstem gilt ab hier: Der Einstieg ist jederzeit möglich. \n• Im Level 3 kommen dann fortlaufend neue Elemente\, Figuren & Technik hinzu. Der Einstieg ist jederzeit möglich. \nFür die Kurse benötigst Du keine feste Tanzpartnerin oder Tanzpartner! Aufgrund unseres flexiblen Kurssystems bist Du auch nicht an einen bestimmten Wochentag gebunden\, sondern kannst flexibel wechselnde oder auch mehrere der verfügbaren Kurstage pro Woche besuchen. \nIn einer Woche werden pro Level an allen Tagen die gleichen Inhalte unterrichtet. Du kannst also selbst entscheiden\, wann und wie oft Du kommen möchtest.
+URL:https://westiecommunity.de/event/wcs-level-3-wuppertal-2/2027-01-31/
+LOCATION:ADTV Tanzschule Schäfer-Koch\, Laurentiusstr. 27\, Wuppertal\, NRW\, 42103\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270202T190000
+DTEND;TZID=Europe/Berlin:20270202T200000
+DTSTAMP:20261020T131728Z
+CREATED:20261006T180136Z
+LAST-MODIFIED:20261020T131728Z
+UID:10004237-1801594800-1801598400@westiecommunity.de
+SUMMARY:WCS Level 2 | Wuppertal
+DESCRIPTION:Unsere regelmäßigen Kursen sind wie folgt aufgeteilt: \n• Im Level 1 lernst Du in 6 x 60 Minuten alle wichtigen Basics – von Left Side Pass bis Whip – und außerdem den besonderen „West Coast Swing-Spirit” kennen. Danach kannst Du direkt weiter in den Level 2! \n• Im Level 2 lernst Du über mehrere Monate weitere fortgeschrittene Basics wie Verlängerungen\, Inside Turns\, Rock'n'Gos und mehr kennen. Durch unser flexibles Kursysstem gilt ab hier: Der Einstieg ist jederzeit möglich. \n• Im Level 3 kommen dann fortlaufend neue Elemente\, Figuren & Technik hinzu. Der Einstieg ist jederzeit möglich. \nFür die Kurse benötigst Du keine feste Tanzpartnerin oder Tanzpartner! Aufgrund unseres flexiblen Kurssystems bist Du auch nicht an einen bestimmten Wochentag gebunden\, sondern kannst flexibel wechselnde oder auch mehrere der verfügbaren Kurstage pro Woche besuchen. \nIn einer Woche werden pro Level an allen Tagen die gleichen Inhalte unterrichtet. Du kannst also selbst entscheiden\, wann und wie oft Du kommen möchtest.
+URL:https://westiecommunity.de/event/wcs-level-2-wuppertal-2/2027-02-02/
 LOCATION:ADTV Tanzschule Schäfer-Koch\, Laurentiusstr. 27\, Wuppertal\, NRW\, 42103\, Germany
 END:VEVENT
 END:VCALENDAR

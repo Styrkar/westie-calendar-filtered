@@ -4,19 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261214T210000
-DTEND;TZID=Europe/Berlin:20261214T233000
-DTSTAMP:20260215T193355Z
-CREATED:20260105T162907Z
-LAST-MODIFIED:20260215T193355Z
-UID:10002228-1797282000-1797291000@westiecommunity.de
-SUMMARY:Monday Blues | TanzenKöln
-DESCRIPTION:🔥 Monday Blues – euer monatliches West Coast Swing Social in Köln! 🔥 \n🗓️ Jeden 2. Montag im Monat | 21:00 – 23:30 Uhr | 5€\n📍 Heliosstr. 6a | 3. Etage | Köln-Ehrenfeld \n“Dance the Monday Blues away“
-URL:https://westiecommunity.de/event/monday-blues-tanzenkoeln-21/2026-12-14/
-LOCATION:TanzenKöln\, Heliosstr. 6a\, Köln\, NRW\, 50825\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261216T210000
 DTEND;TZID=Europe/Berlin:20261216T220000
 DTSTAMP:20261013T082151Z
@@ -238,15 +225,28 @@ LOCATION:1. Rock ‘n’ Roll-Club Düren\, Mariaweilerstr. 30\, Düren\, NRW\, 
 END:VEVENT
 
 BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20261228T190000
+DTEND;TZID=Europe/Berlin:20261228T220000
+DTSTAMP:20261215T125333Z
+CREATED:20261215T125333Z
+LAST-MODIFIED:20261215T125333Z
+UID:10006923-1798484400-1798495200@westiecommunity.de
+SUMMARY:Dancing Week - WCS Practice Night
+DESCRIPTION:Unsere Dancing Week ist der perfekte Ausgleich für die kursfreie Zeit! \nLass uns gemeinsam die Tanzfläche erobern! 💃🕺 \nPROGRAMM \nab 18.30 Uhr Einlass \n19.00 - 20.00 Uhr WCS Workshop (Jùlia arbeitet mit euch am Thema "Build your own pattern") \n20.00 - 22.00 - WCS Practice Night \nPREISE \nDie Practice Night in den Dancing Weeks ist für alle Mitglieder kostenlos buchbar\, ganz einfach mit der regulären Mitgliedschaft. \nFür externe Kunden kostet der Eintritt 5 € \n*vor Ort nur Kartenzahlung möglich*
+URL:https://westiecommunity.de/event/dancing-week-wcs-practice-night/
+LOCATION:Dance Fusion Aachen\, Adalbertsteinweg 208\, Aachen\, NRW\, 52066\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20270101T190000
 DTEND;TZID=Europe/Berlin:20270101T233000
-DTSTAMP:20260220T165741Z
-CREATED:20250112T131158Z
-LAST-MODIFIED:20260220T165741Z
+DTSTAMP:20261215T140257Z
+CREATED:20261215T140256Z
+LAST-MODIFIED:20261215T140257Z
 UID:10000621-1798830000-1798846200@westiecommunity.de
 SUMMARY:WCS Practice Night
 DESCRIPTION:Am 1. Freitag im Monat findet unsere Practice Night mit Fortgeschrittenen-Workshop statt. \nWorkshop ab 19:00 Uhr (Voraussetzung: Five Basics). \nUm 20:00 Uhr startet dann die Party.
-URL:https://westiecommunity.de/event/wcs-und-zouk-practice-night-2-areas/2027-01-01/
+URL:https://westiecommunity.de/event/wcs-und-zouk-practice-night-2-areas-3/
 LOCATION:Dance Fusion Aachen\, Adalbertsteinweg 208\, Aachen\, NRW\, 52066\, Germany
 END:VEVENT
 
