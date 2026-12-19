@@ -4,45 +4,6 @@ PRODID:-//Filtered Westie Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261218T184500
-DTEND;TZID=Europe/Berlin:20261218T200000
-DTSTAMP:20260617T150547Z
-CREATED:20260218T130231Z
-LAST-MODIFIED:20260617T150547Z
-UID:10002212-1797619500-1797624000@westiecommunity.de
-SUMMARY:WCS Intensive mit Hanna & Jérôme | Cut (it) off ⚡️
-DESCRIPTION:Du beherrschst bereits die Basics (Left Side Pass\, Underarm Turn\, Sugar Push\, Sugar Tuck\, Inside Turn und Whip) und möchtest deinen West Coast Swing weiter ausbauen? Dann ist dieser Workshop genau das Richtige für dich! \nUnser WCS Intensive ist so konzipiert\, dass wir in einer kleinen Gruppe bleiben. Dies gibt dir die Möglichkeit wertvolles individuelles Feedback zu erhalten und dich in einer entspannten Lernatmosphäre auf die Inhalte zu konzentrieren. Die Plätze sind daher begrenzt! \nIm Anschluss an die Workshops wird ab 21:30 bis 23 Uhr ausgetanzt – die perfekte Gelegenheit\, das Gelernte zu vertiefen! \nAnmeldung als Paar per Mail an: info@tanzenkoeln.de \nFalls du noch keine Tanzpartner:in hast schreib uns gerne trotzdem - wir führen euch dann zusammen 💕 \n🗓️ Freitag\, 18.12.26 | 18:45 – 20:00 Uhr | 20€\n📍 Heliosstr. 6a | 3. Etage | Köln-Ehrenfeld \nWir freuen uns auf dich! 😊
-URL:https://westiecommunity.de/event/wcs-intensive-mit-hanna-jerome-tba-2/
-LOCATION:TanzenKöln\, Heliosstr. 6a\, Köln\, NRW\, 50825\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261218T201500
-DTEND;TZID=Europe/Berlin:20261218T213000
-DTSTAMP:20260617T150656Z
-CREATED:20260218T130231Z
-LAST-MODIFIED:20260617T150656Z
-UID:10002214-1797624900-1797629400@westiecommunity.de
-SUMMARY:WCS Intensive mit Hanna & Jérôme | Christmas Surprise 🎅🏼🎄
-DESCRIPTION:Du tanzt regelmäßig WCS\, beherrschst neben den Basics (Left Side Pass\, Underarm Turn\, Sugar Push\, Sugar Tuck\, Inside Turn & Whip) auch schon fortgeschrittenere Patterns und Variationen (z.B. Free Spin\, Outside Turn & Open Whip) und möchtest dich mit komplexeren Konzepten befassen? Dann ist dieser Workshop genau das Richtige für dich! In diesem 75-Minütigen Intensive lernst du... es bleibt eine Überraschung! \nUnser WCS Intensive ist so konzipiert\, dass wir in einer kleinen Gruppe bleiben. Dies gibt dir die Möglichkeit wertvolles individuelles Feedback zu erhalten und dich in einer entspannten Lernatmosphäre auf die Inhalte zu konzentrieren. Die Plätze sind daher begrenzt! \nIm Anschluss an die Workshops wird ab 21:30 bis 23 Uhr ausgetanzt – die perfekte Gelegenheit\, das Gelernte zu vertiefen! \nAnmeldung als Paar per Mail an: info@tanzenkoeln.de \nFalls du noch keine Tanzpartner:in hast schreib uns gerne trotzdem - wir führen euch dann zusammen 💕 \n🗓️ Freitag\, 18.12.26 | 20:15 – 21:30 Uhr | 20€\n📍 Heliosstr. 6a | 3. Etage | Köln-Ehrenfeld \nWir freuen uns auf dich! 😊
-URL:https://westiecommunity.de/event/wcs-intensive-mit-hanna-jerome-tba/
-LOCATION:TanzenKöln\, Heliosstr. 6a\, Köln\, NRW\, 50825\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
-DTSTART;TZID=Europe/Berlin:20261218T210000
-DTEND;TZID=Europe/Berlin:20261219T010000
-DTSTAMP:20260916T134215Z
-CREATED:20260916T134215Z
-LAST-MODIFIED:20260916T134215Z
-UID:10003580-1797627600-1797642000@westiecommunity.de
-SUMMARY:WCS-Gala @Tanzforum Aachen
-DESCRIPTION:Weihnachtsgala @ Tanzforum Aachen\nDresscode "schick und elegant"
-URL:https://westiecommunity.de/event/wcs-gala-tanzforum-aachen/
-LOCATION:Tanzforum aachen\, Liebigstraße 9\, Aachen\, NRW\, 52070\, Germany
-END:VEVENT
-
-BEGIN:VEVENT
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T130000
 DTSTAMP:20261007T083008Z
@@ -691,5 +652,31 @@ DESCRIPTION:Du beherrschst bereits die Basics (Left Side Pass\, Underarm Turn\, 
 URL:https://westiecommunity.de/event/wcs-intensive-mit-hanna-jerome-6/
 LOCATION:TanzenKöln\, Heliosstr. 6a\, Köln\, NRW\, 50825\, Germany
 END:VEVENT
-END:VCALENDAR
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270205T190000
+DTEND;TZID=Europe/Berlin:20270205T233000
+DTSTAMP:20260220T165741Z
+CREATED:20250112T131158Z
+LAST-MODIFIED:20260220T165741Z
+UID:10000622-1801854000-1801870200@westiecommunity.de
+SUMMARY:WCS Practice Night
+DESCRIPTION:Am 1. Freitag im Monat findet unsere Practice Night mit Fortgeschrittenen-Workshop statt. \nWorkshop ab 19:00 Uhr (Voraussetzung: Five Basics). \nUm 20:00 Uhr startet dann die Party.
+URL:https://westiecommunity.de/event/wcs-und-zouk-practice-night-2-areas/2027-02-05/
+LOCATION:Dance Fusion Aachen\, Adalbertsteinweg 208\, Aachen\, NRW\, 52066\, Germany
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20270205T201500
+DTEND;TZID=Europe/Berlin:20270205T213000
+DTSTAMP:20261117T165459Z
+CREATED:20260824T090142Z
+LAST-MODIFIED:20261117T165459Z
+UID:10003551-1801858500-1801863000@westiecommunity.de
+SUMMARY:WCS Intensive mit Hanna & Jérôme | Tripple Trouble ☘️3️⃣
+DESCRIPTION:Du tanzt regelmäßig WCS\, beherrschst neben den Basics (Left Side Pass\, Underarm Turn\, Sugar Push\, Sugar Tuck\, Inside Turn & Whip) auch schon fortgeschrittenere Patterns und Variationen (z.B. Free Spin\, Outside Turn & Open Whip) und möchtest dich mit komplexeren Konzepten befassen? Dann ist dieser Workshop genau das Richtige für dich! In diesem 75-Minütigen Intensive lernst du\, was du alles während und mit deinen Tripple Steps machen kannst.  \nUnser WCS Intensive ist so konzipiert\, dass wir in einer kleinen Gruppe bleiben. Dies gibt dir die Möglichkeit wertvolles individuelles Feedback zu erhalten und dich in einer entspannten Lernatmosphäre auf die Inhalte zu konzentrieren. Die Plätze sind daher begrenzt! \nIm Anschluss an die Workshops wird ab 21:30 bis 23 Uhr ausgetanzt – die perfekte Gelegenheit\, das Gelernte zu vertiefen! \nAnmeldung als Paar per Mail an: info@tanzenkoeln.de \nFalls du noch keine Tanzpartner:in hast schreib uns gerne trotzdem - wir führen euch dann zusammen 💕 \n🗓️ 20:15 – 21:30 Uhr | 25€\n📍 Heliosstr. 6a | 3. Etage | Köln-Ehrenfeld \nWir freuen uns auf dich! 😊
+URL:https://westiecommunity.de/event/wcs-intensive-mit-hanna-jerome-3/
+LOCATION:TanzenKöln\, Heliosstr. 6a\, Köln\, NRW\, 50825\, Germany
+END:VEVENT
+
 END:VCALENDAR
